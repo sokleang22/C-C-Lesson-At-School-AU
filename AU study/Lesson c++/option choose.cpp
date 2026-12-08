@@ -12,28 +12,28 @@ int main(){
     cout<<"1= finding MAX\n";
     cout<<"2= finding MIN\n";
         cout << "--------------------\n";
-    cout<<"Enter your option : ";
+    cout<<"Enter your option here : ";
     cin>>op;
         cout << "--------------------\n";
     switch(op){
         case 1:
             if(a>b){
-                cout<<"MAX value is : "<<a;
+                cout<<"MAX value isss : "<<a;
             }
             else{
-                cout<<"MAX value is : "<<b;
+                cout<<"MAX value issss : "<<b;
             }
             break;
         case 2:
             if(a<b){
-                cout<<"MIN value is : "<<a;
+                cout<<"MIN value issss : "<<a;
             }
             else{
-                cout<<"MIN value is : "<<b;
+                cout<<"MIN value isss : "<<b;
             }
             break;
         default:
-            cout<<"Invalid option";
+            cout<<"Invalid optionss";
 
     }
     getch();
